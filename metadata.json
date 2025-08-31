@@ -1,0 +1,5 @@
+{
+  "name": "Red Data Mapper",
+  "description": "レッドデータブックに掲載されている絶滅危惧種を地図上に記録し、視覚的に確認することができるアプリケーションです。AIによる画像生成機能も搭載しています。",
+  "requestFramePermissions": []
+}
